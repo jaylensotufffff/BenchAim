@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bench Aim</string>
+    <string name="aim_desc">Sends the aiming swipes. Needed for aim assist.</string>
+</resources>
